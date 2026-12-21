@@ -3,3 +3,7 @@
 -r requirements_test.txt
 pytest-homeassistant-custom-component
 pyyaml>=5.4 # not directly required, pinned by Snyk to avoid a vulnerability
+# habluetooth 10 renamed util.recover_adapter, which the mock_bluetooth_adapters
+# fixture in pytest-homeassistant-custom-component 0.13.375 still patches, so
+# every integration test errors at setup. Drop this once that fixture is fixed.
+habluetooth<10
