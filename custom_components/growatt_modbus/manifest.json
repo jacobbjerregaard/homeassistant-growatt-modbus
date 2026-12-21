@@ -1,6 +1,7 @@
 {
     "domain": "growatt_modbus",
     "name": "Growatt Modbus",
+    "categories": ["energy.solar_batteries"],
     "codeowners": ["@jacobbjerregaard"],
     "config_flow": true,
     "documentation": "https://github.com/jacobbjerregaard/homeassistant-growatt-modbus",
